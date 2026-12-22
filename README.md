@@ -40,7 +40,8 @@ The site is served from `/rules`, so internal links in components go through `wi
 
 ## Adding a game
 
-Create `src/content/games/<slug>.md`. The file name becomes the URL (`/games/<slug>/`).
+Run `npm run new` to answer a few prompts and get the file below with its frontmatter filled in.
+Or create `src/content/games/<slug>.md`. The file name becomes the URL (`/games/<slug>/`).
 
 ```yaml
 ---

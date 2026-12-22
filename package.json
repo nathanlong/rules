@@ -13,7 +13,8 @@
     "test:e2e": "playwright test",
     "parity": "node scripts/snapshot-urls.mjs dist > tests/parity/astro.json && node scripts/compare-urls.mjs tests/parity/baseline.json tests/parity/astro.json",
     "format": "prettier --write .",
-    "deploy": "./bin/deploy.sh"
+    "deploy": "./bin/deploy.sh",
+    "new": "node scripts/new-game.mjs"
   },
   "repository": {
     "type": "git",
